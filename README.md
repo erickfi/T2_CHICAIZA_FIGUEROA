@@ -87,7 +87,7 @@ Los tamaños de pila son valores de configuración iniciales y deberán validars
 
 ### Instrucciones de compilación y grabación
 
-El proyecto se ha desarrollado utilizando una placa ESP32-S3, Visual Studio Code y la extensión Espressif IDF, con ESP-IDF 5.5.
+El proyecto se ha desarrollado utilizando una placa ESP32-S3, Visual Studio Code y la extensión Espressif IDF, con ESP-IDF 6.1.
 
 Para compilar el proyecto, se debe abrir la carpeta del proyecto desde Visual Studio Code, seleccionar el objetivo esp32s3 y ejecutar la compilación mediante la extensión Espressif IDF. También se puede realizar desde la terminal:
 
